@@ -191,6 +191,10 @@ nist-algs	OID_NIST_HASH_SHA256	2.16.840.1.101.3.4.2.1	sha256	Secure Hash Algorit
 nist-algs	OID_NIST_HASH_SHA384	2.16.840.1.101.3.4.2.2	sha384	Secure Hash Algorithm that uses a 384 bit key (SHA384)
 nist-algs	OID_NIST_HASH_SHA512	2.16.840.1.101.3.4.2.3	sha512	Secure Hash Algorithm that uses a 512 bit key (SHA512)
 
+fips204	OID_SIG_ML_DSA_44	2.16.840.1.101.3.4.3.17	ml-dsa-44	NIST PQC ML-DSA-44 (FIPS 204), security category 2
+fips204	OID_SIG_ML_DSA_65	2.16.840.1.101.3.4.3.18	ml-dsa-65	NIST PQC ML-DSA-65 (FIPS 204), security category 3
+fips204	OID_SIG_ML_DSA_87	2.16.840.1.101.3.4.3.19	ml-dsa-87	NIST PQC ML-DSA-87 (FIPS 204), security category 5
+
 fips205	OID_SIG_SLH_DSA_SHA2_128S	2.16.840.1.101.3.4.3.20	slh-dsa-sha2-128s	NIST PQC SLH-DSA with 128-bit security, SHA-2 internal hash
 fips205	OID_SIG_SLH_DSA_SHA2_128F	2.16.840.1.101.3.4.3.21	slh-dsa-sha2-128f	NIST PQC SLH-DSA with 128-bit security, SHA-2 internal hash
 fips205	OID_SIG_SLH_DSA_SHA2_192S	2.16.840.1.101.3.4.3.22	slh-dsa-sha2-192s	NIST PQC SLH-DSA with 192-bit security, SHA-2 internal hash
