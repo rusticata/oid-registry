@@ -39,6 +39,7 @@ pkcs12 = []
 x500 = []
 x509 = []
 x962 = []
+fips204 = []
 fips205 = []
 
 [dependencies]
